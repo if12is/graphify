@@ -10,9 +10,6 @@ This fork adds a Laravel layer to graphify. On a Laravel project the graph now h
 
 The original graphify saw a Laravel app as plain PHP classes, so almost all of this was missing.
 
-**Results on 6 real Laravel apps (before / after, with every number measured):**
-https://compertme.github.io/graphify/
-
 - Code: this repository, branch [`laravel`](https://github.com/if12is/graphify/tree/laravel)
 - Laravel layer source: [`graphify/extractors/laravel/`](graphify/extractors/laravel/)
 - Upstream: generic PHP/JS fixes offered as Graphify-Labs/graphify PRs #4626–#4632, Laravel proposal #4633
