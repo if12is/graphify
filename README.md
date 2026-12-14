@@ -13,7 +13,7 @@
 > - **Install it on any machine and connect Claude Code, Cursor, Codex or any agent:** [LARAVEL.md](LARAVEL.md)
 >
 > ```bash
-> uv tool install --force "git+https://github.com/CompertMe/graphify@laravel"
+> uv tool install --force "git+https://github.com/if12is/graphify@laravel"
 > ```
 
 <p align="center">

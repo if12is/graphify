@@ -13,7 +13,7 @@ The original graphify saw a Laravel app as plain PHP classes, so almost all of t
 **Results on 6 real Laravel apps (before / after, with every number measured):**
 https://compertme.github.io/graphify/
 
-- Code: this repository, branch [`laravel`](https://github.com/CompertMe/graphify/tree/laravel)
+- Code: this repository, branch [`laravel`](https://github.com/if12is/graphify/tree/laravel)
 - Laravel layer source: [`graphify/extractors/laravel/`](graphify/extractors/laravel/)
 - Upstream: generic PHP/JS fixes offered as Graphify-Labs/graphify PRs #4626–#4632, Laravel proposal #4633
 
@@ -24,13 +24,13 @@ https://compertme.github.io/graphify/
 You need `git` and [`uv`](https://docs.astral.sh/uv/getting-started/installation/). uv brings its own Python 3.10+.
 
 ```bash
-uv tool install --force "git+https://github.com/CompertMe/graphify@laravel"
+uv tool install --force "git+https://github.com/if12is/graphify@laravel"
 ```
 
 Windows (PowerShell) uses the same command. With pipx instead of uv:
 
 ```bash
-pipx install --force "git+https://github.com/CompertMe/graphify@laravel"
+pipx install --force "git+https://github.com/if12is/graphify@laravel"
 ```
 
 Check that the Laravel build is the one installed (macOS/Linux, uv):
@@ -46,7 +46,7 @@ Check that the Laravel build is the one installed (macOS/Linux, uv):
 ### Update to the latest version
 
 ```bash
-uv tool install --force --refresh "git+https://github.com/CompertMe/graphify@laravel"
+uv tool install --force --refresh "git+https://github.com/if12is/graphify@laravel"
 ```
 
 `--refresh` matters: without it uv can reuse its cached copy of the branch.
@@ -152,7 +152,7 @@ Edges resolved through this file are marked `INFERRED` with `via: graphifyrc`. M
 ```text
 Set up graphify with Laravel support for this project.
 1. If `graphify` is missing or is not the Laravel build, install it:
-   uv tool install --force --refresh "git+https://github.com/CompertMe/graphify@laravel"
+   uv tool install --force --refresh "git+https://github.com/if12is/graphify@laravel"
    Do NOT install the PyPI package "graphifyy": it has no Laravel layer.
    Verify: "$(uv tool dir)/graphifyy/bin/python" -c "import graphify.extractors.laravel"
 2. cd to the Laravel root (the folder with `artisan`).
